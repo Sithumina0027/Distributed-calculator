@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Distributed Calculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|d:\\distributed calculator\\calculatorserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|solutionrelative:calculatorserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9735356-D043-46EB-92D0-1A5016F7D129}|Shared\\Shared.csproj|d:\\distributed calculator\\shared\\vectorclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9735356-D043-46EB-92D0-1A5016F7D129}|Shared\\Shared.csproj|solutionrelative:shared\\vectorclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF1F393-329F-40C2-AB74-B2093595B670}|CalculatorClient\\CalculatorClient.csproj|d:\\distributed calculator\\calculatorclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF1F393-329F-40C2-AB74-B2093595B670}|CalculatorClient\\CalculatorClient.csproj|solutionrelative:calculatorclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9735356-D043-46EB-92D0-1A5016F7D129}|Shared\\Shared.csproj|d:\\distributed calculator\\shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9735356-D043-46EB-92D0-1A5016F7D129}|Shared\\Shared.csproj|solutionrelative:shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|d:\\distributed calculator\\calculatorserver\\calculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|solutionrelative:calculatorserver\\calculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|d:\\distributed calculator\\calculatorserver\\services\\greeterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|solutionrelative:calculatorserver\\services\\greeterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|d:\\distributed calculator\\calculatorserver\\protos\\calculator.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|solutionrelative:calculatorserver\\protos\\calculator.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|d:\\distributed calculator\\calculatorserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C8665807-7EDF-489C-BE8A-E66677C32E54}|CalculatorServer\\CalculatorServer.csproj|solutionrelative:calculatorserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Distributed Calculator\\CalculatorClient\\Program.cs",
+              "RelativeDocumentMoniker": "CalculatorClient\\Program.cs",
+              "ToolTip": "D:\\Distributed Calculator\\CalculatorClient\\Program.cs",
+              "RelativeToolTip": "CalculatorClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:08:42.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Distributed Calculator\\CalculatorServer\\appsettings.json",
+              "RelativeDocumentMoniker": "CalculatorServer\\appsettings.json",
+              "ToolTip": "D:\\Distributed Calculator\\CalculatorServer\\appsettings.json",
+              "RelativeToolTip": "CalculatorServer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T17:08:27.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GreeterService.cs",
+              "DocumentMoniker": "D:\\Distributed Calculator\\CalculatorServer\\Services\\GreeterService.cs",
+              "RelativeDocumentMoniker": "CalculatorServer\\Services\\GreeterService.cs",
+              "ToolTip": "D:\\Distributed Calculator\\CalculatorServer\\Services\\GreeterService.cs",
+              "RelativeToolTip": "CalculatorServer\\Services\\GreeterService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:08:21.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VectorClock.cs",
+              "DocumentMoniker": "D:\\Distributed Calculator\\Shared\\VectorClock.cs",
+              "RelativeDocumentMoniker": "Shared\\VectorClock.cs",
+              "ToolTip": "D:\\Distributed Calculator\\Shared\\VectorClock.cs",
+              "RelativeToolTip": "Shared\\VectorClock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:07:51.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Distributed Calculator\\Shared\\Class1.cs",
+              "RelativeDocumentMoniker": "Shared\\Class1.cs",
+              "ToolTip": "D:\\Distributed Calculator\\Shared\\Class1.cs",
+              "RelativeToolTip": "Shared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T17:07:49.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "calculator.proto",
+              "DocumentMoniker": "D:\\Distributed Calculator\\CalculatorServer\\Protos\\calculator.proto",
+              "RelativeDocumentMoniker": "CalculatorServer\\Protos\\calculator.proto",
+              "ToolTip": "D:\\Distributed Calculator\\CalculatorServer\\Protos\\calculator.proto",
+              "RelativeToolTip": "CalculatorServer\\Protos\\calculator.proto",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-10-16T03:52:46.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Distributed Calculator\\CalculatorServer\\Program.cs",
+              "RelativeDocumentMoniker": "CalculatorServer\\Program.cs",
+              "ToolTip": "D:\\Distributed Calculator\\CalculatorServer\\Program.cs",
+              "RelativeToolTip": "CalculatorServer\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T03:52:12.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CalculatorService.cs",
+              "DocumentMoniker": "D:\\Distributed Calculator\\CalculatorServer\\CalculatorService.cs",
+              "RelativeDocumentMoniker": "CalculatorServer\\CalculatorService.cs",
+              "ToolTip": "D:\\Distributed Calculator\\CalculatorServer\\CalculatorService.cs",
+              "RelativeToolTip": "CalculatorServer\\CalculatorService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T03:52:07.469Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
